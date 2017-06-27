@@ -13,4 +13,10 @@ It is recommended to use:
 ### Indentation
 4 spaces of indentation, and no tab characters should be used.
 
+### Comments
+Triple quote format is preferred for docstring that appears as first statement in classes, methods or functions.
+
+A single line above the code is recommended.
+
+
 
