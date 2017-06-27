@@ -16,7 +16,7 @@ It is recommended to use:
 ### Comments
 Triple quote format is preferred for docstring that appears as first statement in classes, methods or functions.
 
-A single line above the code is recommended.
+A single line above the code is recommended. Add full stop at the end of each comment.
 
 ### Others
 Use two empty lines between `def`'s.
