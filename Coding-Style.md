@@ -1,5 +1,5 @@
 ### Programming language
-We use Python 2 as the core programming language for the core modules.
+We use Python 2 as the programming language for the core modules.
 
 ### Naming convection
 It is recommended to use:
