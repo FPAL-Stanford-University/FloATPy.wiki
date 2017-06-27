@@ -18,5 +18,6 @@ Triple quote format is preferred for docstring that appears as first statement i
 
 A single line above the code is recommended.
 
-
+### Others
+Use two empty lines between `def`'s.
 
