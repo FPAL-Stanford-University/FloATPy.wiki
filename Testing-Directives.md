@@ -1,4 +1,4 @@
-### Testing
+### Testing is absolutely necessary!
 For every module `module_name.py`, write a corresponding test class `TestModuleName` in a `tests/test_module_name.py` file using the [`unittest`](https://docs.python.org/3/library/unittest.html) package. This then allows automated testing using `python -m unittest discover -s floatpy/tests -v` from the project directory
 * Write one test file for each module you write
 * Use long and descriptive names for each test
