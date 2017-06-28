@@ -21,3 +21,6 @@ A single line above the code is recommended. Add full stop at the end of each co
 ### Others
 Use two empty lines between `def`'s.
 
+### Testing
+For every class `ClassName`, write a corresponding test class `ClassNameTest` in the `tests/` directory using the `unittest` package
+* Use long and descriptive names for each test
