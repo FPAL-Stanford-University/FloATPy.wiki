@@ -20,3 +20,5 @@ A single line above the code is recommended. Add full stop at the end of each co
 
 ### Others
 Use two empty lines between `def`'s.
+
+Use underscore `_private` to indicate attribute or method are for private use
