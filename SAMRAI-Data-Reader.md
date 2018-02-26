@@ -145,11 +145,11 @@ plt.show()
 
 
 
-![png](output_7_1.png)
+[[/tutorials/samrai_data_reader/output_7_1.png]]
 
 
 
-![png](output_7_2.png)
+[[/tutorials/samrai_data_reader/output_7_2.png]]
 
 
 # Read data upsampled to highest level in a sub-domain
@@ -207,7 +207,7 @@ plt.show()
 ```
 
 
-![png](output_10_0.png)
+[[/tutorials/samrai_data_reader/output_10_0.png]]
 
 
 # Compute the vorticity field with explicit differentiator
@@ -252,5 +252,5 @@ plt.show()
 
 
 
-![png](output_12_1.png)
+[[/tutorials/samrai_data_reader/output_12_1.png]]
 
