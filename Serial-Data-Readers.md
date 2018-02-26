@@ -1,5 +1,5 @@
 
-# Tutorial 02: Serial Data Readers
+# Tutorial 01: Serial Data Readers
 
 There are several serial data readers provided in FloATPy to read data in different format. The abstract methods and properties defined in the `BaseReader` class are all implemented in the serial data readers.
 
