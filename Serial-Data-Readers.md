@@ -200,7 +200,7 @@ plt.show()
 ```
 
 
-![png](output_12_0.png)
+[[/tutorials/tutorial_serial_data_readers/output_12_0.png]]
 
 
 
