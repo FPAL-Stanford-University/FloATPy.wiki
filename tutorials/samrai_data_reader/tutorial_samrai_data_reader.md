@@ -121,8 +121,8 @@ plt.show()
 Read and plot density data at highest level.
 """
 
-x_coords, y_coords = data_reader.getCoordinatesAtOneLevel(1)
-data_reader.readDataAtOneLevel(('density',), 1)
+x_coords, y_coords = data_reader.getCoordinatesAtOneLevel(2)
+data_reader.readDataAtOneLevel(('density',), 2)
 rho = data_reader.getData('density')
 
 # Mask non-existing data (NaN).
@@ -145,11 +145,11 @@ plt.show()
 
 
 
-[[/tutorials/samrai_data_reader/output_7_1.png]]
+![png](output_7_1.png)
 
 
 
-[[/tutorials/samrai_data_reader/output_7_2.png]]
+![png](output_7_2.png)
 
 
 # Read data upsampled to highest level in a sub-domain
@@ -207,7 +207,7 @@ plt.show()
 ```
 
 
-[[/tutorials/samrai_data_reader/output_10_0.png]]
+![png](output_10_0.png)
 
 
 # Compute the vorticity field with explicit differentiator
@@ -252,5 +252,5 @@ plt.show()
 
 
 
-[[/tutorials/samrai_data_reader/output_12_1.png]]
+![png](output_12_1.png)
 
