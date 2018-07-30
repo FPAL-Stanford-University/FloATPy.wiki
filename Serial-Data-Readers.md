@@ -124,7 +124,7 @@ FloATPy also provides classes to compute derivatives. The cell below shows how t
 
 ```python
 # Load the explict differentiator class.
-from floatpy.derivatives import ExplicitDifferentiator
+from floatpy.derivatives.explicit_differentiator import ExplicitDifferentiator
 
 # Get the velocity data and compute the vorticity.
 
