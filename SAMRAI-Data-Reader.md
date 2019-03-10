@@ -34,7 +34,7 @@ The first visualization dump is set as the current step during the initializatio
 ```python
 # Get the SAMRAI serial data reader.
 data_reader = samrai_reader.SamraiDataReader('./viz_2D_Richtmyer_Meshkov_instability/', \
-                                            periodic_dimensions = (False, True),
+                                            periodic_dimensions = (False, True), \
                                             upsampling_method = 'sixth_order_Lagrange')
 
 # Get all the available steps to read and current step.
